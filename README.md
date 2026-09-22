@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zakariahizzi&label=Profile%20views&color=0e75b6&style=flat" alt="zakariahizzi" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://reactportfoliovite.netlify.app/](https://reactportfoliovite.netlify.app/)
-
 - 📫 How to reach me **zakariaxhizzi@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
